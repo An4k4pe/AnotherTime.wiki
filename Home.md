@@ -19,5 +19,5 @@ Missioni per riappacificare le varie nazioni
 - evitare Gore eccessivo e morboso
 
 Relazioni accettate e adulte
-
-
+<details>
+</details>

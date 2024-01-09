@@ -12,7 +12,7 @@ Conflitti tra Pg accettati, ma devono essere risolti
 Missioni per riappacificare le varie nazioni
 
 # Linee e Veli
-**lineee **
+**linee**
 - Evitare il potere dell’amicizia
 
 **Veli**: 

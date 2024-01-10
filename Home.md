@@ -19,7 +19,7 @@ Come si raggiunge Ania?
 Magia e Tecnologia
 La magia è diffusa ovunque, non tutti sono maghi, ma la magia risolve in qualche modo i problemi anche comuni
 Tecnologia steampunk, limitato in qualche luogo, animata da magia
-[[Kohatu](https://github.com/An4k4pe/AnotherTime/wiki/Basi), minerale grezzo che può assorbire la magia, la purezza e qualità incidono sulla quantità di magia che può immagazzinare e sulla durata
+[Kohatu](https://github.com/An4k4pe/AnotherTime/wiki/Basi), minerale grezzo che può assorbire la magia, la purezza e qualità incidono sulla quantità di magia che può immagazzinare e sulla durata
 ##Minacce
 Il grande reset
 L’impero di Teburg vuole annettere le altre nazioni per equilibrare la situazione magica

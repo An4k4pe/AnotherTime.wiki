@@ -1,4 +1,3 @@
-
 # Tono
 Drammatico con elementi di leggerezza Stile anime
 

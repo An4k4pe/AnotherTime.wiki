@@ -23,4 +23,4 @@ Tecnologia steampunk, limitato in qualche luogo, animata da magia
 
 # Minacce
 - Il grande reset
-- L’impero di Teburg vuole annettere le altre nazioni per equilibrare la situazione magica
+- L’[Impero di Teburg](https://github.com/An4k4pe/AnotherTime/wiki/Impero-di-Teburg) vuole annettere le altre nazioni per equilibrare la situazione magica

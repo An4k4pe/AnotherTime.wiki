@@ -1,7 +1,7 @@
 # Mappa 
-<details>
+<details> <summary> mappa </summary>
 ![Mappa](https://github.com/An4k4pe/AnotherTime/assets/117487876/5e979c86-7be8-4f4d-a246-041e9c9e8f18)
-<\details>
+</details> <div>
 
 ## Caratteristiche del mondo
 - Isole volanti

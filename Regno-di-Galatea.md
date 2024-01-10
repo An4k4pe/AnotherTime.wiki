@@ -4,7 +4,7 @@ Il regno è stato fondato da una delle principali famiglie di [Arcanum]() ed è 
 
 Tra le grande nazioni è quella più tecnologicamente e magicamente arretrata
 
-# Movimento
+# Metodi di movimento
 
 Carri trainati da animali, magici in alcuni casi. Navi a vele spinte dal vento, ma possono essere aiutate dai maghi
 

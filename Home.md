@@ -1,18 +1,18 @@
-#Fondamenta e Creazione dell'ambientazione
-##Tono
+# Fondamenta e Creazione dell'ambientazione
+## Tono
 Drammatico con elementi di leggerezza Stile anime
 
-##Desiderata
+## Desiderata
 Bene e male con livelli di grigio, non netti bianchi e neri Regni in guerra e politiche Conflitti tra Pg accettati, ma devono essere risolti Missioni per riappacificare le varie nazioni
 
-##Linee e Veli
+## Linee e Veli
 **linee**
 Evitare il potere dell’amicizia 
 **Veli:**
 evitare Gore eccessivo e morboso
 Relazioni accettate e adulte
 
-##Segreti e Misteri
+## Segreti e Misteri
 Profezie su un futuro reset, ce ne sono già stati in passato, ma nessuno sa quanti e probabilmente nessuno sa dei reset
 Le forze della natura sono adorate come divinità, ma sopra di loro, sconosciute ai mortali, ci sono entità cosmiche in contrasto tra loro e alcune vogliono impedire i reset e useranno degli umani come loro avatar
 Come si raggiunge Ania?

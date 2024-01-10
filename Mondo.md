@@ -16,7 +16,7 @@ La capitale, *Anburn*, costituisce il fulcro dell'accademia di magia più illust
 veicoli personali volanti, tipo volopattino o alianti e aeronavi alimentati a magia 
 
 #### Relazione con le altre nazioni
-Fortemente isolazionista, ha sviluppato una profonda e strutturata conoscenza della magia, cacciando o eliminando chiunque non ne possedesse. Ha accettato l’accordo con il [Regno di Galatea](https://github.com/An4k4pe/AnotherTime/wiki/Mondo/###%Regno%di%Galatea) per aumentare la conoscenza dell’arcano
+Fortemente isolazionista, ha sviluppato una profonda e strutturata conoscenza della magia, cacciando o eliminando chiunque non ne possedesse. Ha accettato l’accordo con il [Regno di Galatea](https://github.com/An4k4pe/AnotherTime/wiki/Mondo/#Regno-di-Galatea) per aumentare la conoscenza dell’arcano
 
 Ignora le altre nazioni considerandosi superiore a loro in tutto
 ### Arcanum

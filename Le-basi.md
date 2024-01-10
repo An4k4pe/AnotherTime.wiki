@@ -32,4 +32,3 @@ Relazioni accettate e adulte
 - Il grande reset
 - L’impero di Teburg vuole annettere le altre nazioni per equilibrare la situazione magica
 
-<details></details>

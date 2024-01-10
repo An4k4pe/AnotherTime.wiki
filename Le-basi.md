@@ -1,4 +1,3 @@
-Welcome to the AnotherTime wiki!
 # Fondamenta e Creazione dell'ambientazione 
 
 ## Tono

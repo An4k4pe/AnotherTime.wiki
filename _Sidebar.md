@@ -11,9 +11,10 @@
    - [Terre libere di Eruwa](https://github.com/An4k4pe/AnotherTime/wiki/Terre-libere-di-Eruwa)
 
 # Personaggi 
-- 
-- 
-- 
+- [Aerion Skyheart](https://github.com/An4k4pe/AnotherTime/wiki/Aerion)
+- [Laurel](https://github.com/An4k4pe/AnotherTime/wiki/Laurel)
+- [Gabriel "Rusty" Raven](https://github.com/An4k4pe/AnotherTime/wiki/Gabriel)
+- [Fulminino Scintilla](https://github.com/An4k4pe/AnotherTime/wiki/Fulminino)
 - [Alvira Orlando](https://github.com/An4k4pe/AnotherTime/wiki/Alvira)
 # PnG
 -

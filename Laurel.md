@@ -1,3 +1,4 @@
+**Giocatore**: Aryon
 # Laurel Velvilius
 Ex membro dell’esercito dell'[Impero di Teburg](https://github.com/An4k4pe/AnotherTime/wiki/Impero-di-Teburg) reparto ingegneri, ho contribuito a progettare tecnologia magitech tra cui il mio mecha, primo della serie di mech modulari
 L’[ufficiale Asticus](https://github.com/An4k4pe/AnotherTime/wiki/Asticus), era il responsabile della squadra ingegneri, persona molto abile e carismatica, capisce ciò che gli altri vogliono sentirsi dire e li sfrutta per raggiungere gli obiettivi dell’impero, non si separa mai dal suo lupo

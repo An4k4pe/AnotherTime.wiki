@@ -1,0 +1,1 @@
+Imperatore dell'[Impero di Teburg](https://github.com/An4k4pe/AnotherTime/wiki/Impero-di-Teburg), non sa usare la magia, diversi eventi nella sua vita gli hanno causato un senso di inferiorità e insoddisfazione rispetto ai maghi, l'inferiorità si è tramutata in bisogno di creare le condizioni per cui un non-mago deve avere pari capacità di un mago

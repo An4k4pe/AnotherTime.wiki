@@ -1,6 +1,6 @@
 # Laurel Velvilius
-Ex membro dell’esercito dell'[Impero di Teburg]( reparto ingegneri, ho contribuito a progettare tecnologia magitech tra cui il mio mecha, primo della serie di mech modulari
-L’ufficiale Asticus, era il resposabile della squadra ingegneri, persona molto abile e carismatica, capisce ciò che gli altri vogliono sentirsi dire e li sfrutta per raggiungere gli obiettivi dell’impero, non si separa mai dal suo lupo
+Ex membro dell’esercito dell'[Impero di Teburg](https://github.com/An4k4pe/AnotherTime/wiki/Impero-di-Teburg) reparto ingegneri, ho contribuito a progettare tecnologia magitech tra cui il mio mecha, primo della serie di mech modulari
+L’[ufficiale Asticus](https://github.com/An4k4pe/AnotherTime/wiki/Asticus), era il responsabile della squadra ingegneri, persona molto abile e carismatica, capisce ciò che gli altri vogliono sentirsi dire e li sfrutta per raggiungere gli obiettivi dell’impero, non si separa mai dal suo lupo
 Fuggendo ho rubato il progetto di un modulo volante che permette di superare di molto l’altezza raggiungibile da qualunque altra aeronave, il progetto però non è ancora completo, ora che ha disertato, l’impero ha inviato i magistri per recuperare il progetto
 Il progetto del mecha mi ha garantito l’entrata nell’esercito, il mio maestro era in forte disaccordo, ma credevo molto nell’ideologia di teburg e gli ho voltato le spalle
 Le altre armature e bipedi magitech nascono con dei moduli fissi non modificabili, il mio come primo prototipo è modulare

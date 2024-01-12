@@ -1,3 +1,5 @@
+![Laurel_Velvilius_Aryon](https://github.com/An4k4pe/AnotherTime/assets/117487876/b621c301-0234-4ed3-8eca-649d9cd181ce)
+
 **Giocatore**: Aryon
 # Laurel Velvilius
 Ex membro dell’esercito dell'[Impero di Teburg](https://github.com/An4k4pe/AnotherTime/wiki/Impero-di-Teburg) reparto ingegneri, ho contribuito a progettare tecnologia magitech tra cui il mio mecha, primo della serie di mech modulari

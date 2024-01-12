@@ -1,4 +1,4 @@
-https://cdn.discordapp.com/attachments/1176985556400472134/1182330972507738222/db0c1f2c-632e-4ff4-9df7-5b6d9b9af36b.jpg?ex=65b27306&is=659ffe06&hm=82454cdbbbd8485458fd3d0d4f487ac4eb3c6501969d01b16df211935ed35fbf&
+![Aerion Skyheart](https://github.com/An4k4pe/AnotherTime/assets/117487876/b6670a06-5290-4e4a-9335-8f2f50cfee85)
 
 Nelle [Montagne Landeer](https://github.com/An4k4pe/AnotherTime/wiki/Montagne-Landeer) i monaci recitavano sempre questa profezia:
 "In un'epoca corrotta dalla magia abusata, un oscuro tiranno semina morte e distruzione. Tuttavia, un pugno destinato a colpire emergerà, portatore di giustizia e cambiamento. Con un colpo ben assestato, il male sarà sconfitto, e il destino del mondo si trasformerà, aprendo la strada a un'era di rinascita e pace".

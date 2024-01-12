@@ -12,12 +12,12 @@
 
 # Personaggi 
 - [Aerion Skyheart](https://github.com/An4k4pe/AnotherTime/wiki/Aerion)
-- [Laurel](https://github.com/An4k4pe/AnotherTime/wiki/Laurel)
+- [Laurel Velvilius](https://github.com/An4k4pe/AnotherTime/wiki/Laurel)
 - [Gabriel "Rusty" Raven](https://github.com/An4k4pe/AnotherTime/wiki/Gabriel)
 - [Fulminino Scintilla](https://github.com/An4k4pe/AnotherTime/wiki/Fulminino)
 - [Alvira Orlando](https://github.com/An4k4pe/AnotherTime/wiki/Alvira)
 # PnG
--
+- [Ufficiale Asticus](https://github.com/An4k4pe/AnotherTime/wiki/Asticus)
 - [xxx Orlando](https://github.com/An4k4pe/AnotherTime/wiki/Re-Orlando)
 # Cose interessanti
 - [Kohatu](https://github.com/An4k4pe/AnotherTime/wiki/Kohatu)

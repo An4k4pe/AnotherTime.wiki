@@ -9,7 +9,6 @@
    - [Regno di Galatea](https://github.com/An4k4pe/AnotherTime/wiki/Regno-di-Galatea)
    - [Mystria](https://github.com/An4k4pe/AnotherTime/wiki/Mystria)
    - [Terre libere di Eruwa](https://github.com/An4k4pe/AnotherTime/wiki/Terre-libere-di-Eruwa)
-
 # Personaggi 
 - [Aerion Skyheart](https://github.com/An4k4pe/AnotherTime/wiki/Aerion)
 - [Laurel Velvilius](https://github.com/An4k4pe/AnotherTime/wiki/Laurel)
@@ -23,3 +22,4 @@
 # Cose interessanti
 - [Kohatu](https://github.com/An4k4pe/AnotherTime/wiki/Kohatu)
 - [Cimelio di Famiglia](https://github.com/An4k4pe/AnotherTime/wiki/Cimelio)
+# [Sessioni](https://github.com/An4k4pe/AnotherTime/wiki/Sessioni)

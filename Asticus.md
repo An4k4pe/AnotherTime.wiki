@@ -13,3 +13,9 @@ Ufficiale dell'esercito di Teburg responsabile del settore ricerca e sviluppo, p
 ![206da5dce9c34843accfc5824f117f6a](https://github.com/An4k4pe/AnotherTime/assets/117487876/3b0b2389-3c71-41bd-afd7-41d50c4ff907)
 
 Dal recente incontro [Gabriel](https://github.com/An4k4pe/AnotherTime/wiki/Gabriel) ha scoperto essere Asticus molto simile ad un [Mystriano](https://github.com/An4k4pe/AnotherTime/wiki/Mystria), perlomeno come sensazione magica che gli dà
+
+<details> Informazioni
+
+![image](https://github.com/An4k4pe/AnotherTime/assets/117487876/2d2a9169-8266-4a00-8b4f-e389fea0bd5b)
+
+</details>

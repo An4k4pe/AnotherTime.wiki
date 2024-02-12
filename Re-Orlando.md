@@ -1,0 +1,2 @@
+Padre di [Alvira](https://github.com/An4k4pe/AnotherTime/wiki/Alvira) e monarca del [Regno di Galatea](https://github.com/An4k4pe/AnotherTime/wiki/Regno-di-galatea).
+Alla ricerca di un alleanza con il [Regno di Fabula](https://github.com/An4k4pe/AnotherTime/wiki/Regno-di-Fabula) ha promesso la figlia ad uno dei consoli imperatori

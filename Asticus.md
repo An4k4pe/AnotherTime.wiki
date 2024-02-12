@@ -1,4 +1,4 @@
-**Ufficiale Asticus**
+# Ufficiale Asticus
 ![9236766f3dc15b25e5455f67092fbabd](https://github.com/An4k4pe/AnotherTime/assets/117487876/a3c506c2-bd4f-4c66-9e17-98404fe2d989)
 
 Ufficiale dell'esercito di Teburg responsabile del settore ricerca e sviluppo, pare che sia uno dei responsabili del grande miglioramento tecnologico dell'impero, non si allontana mai dal suo lupo evidentemente potenziato dal [Kohatu](https://github.com/An4k4pe/AnotherTime/wiki/Kohatu)

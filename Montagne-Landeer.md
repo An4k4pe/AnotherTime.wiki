@@ -5,11 +5,11 @@ Leggendarie catene montuose volanti mai avvistate durante le navigazioni marine 
 Da queste nuvole solide delle mitiche Landeer Mountain proviene *[Aerion Skyheart](https://github.com/An4k4pe/AnotherTime/wiki/Aerion)* 
 
 Nelle imponenti Landeer Mountain, tutti i monaci dedicano un'ora al giorno alla preghiera al dio Lucius, sovrano del vento e della vita. Utilizzano un verso specifico per richiedere energia e forza: 
-* Ad te, deo Luci, gratiam tuam invoco,
-tu, ventorum dominator
-omnium quod illuminat et vitam dat,
-a te sapientem auxilium peto
-effulge has manus, ut malum vincamus!*
+_Ad te, deo Luci, gratiam tuam invoco,_
+_tu, ventorum dominator_
+_omnium quod illuminat et vitam dat,_
+_a te sapientem auxilium peto_
+_effulge has manus, ut malum vincamus!_
 
 # Metodi di movimento
 

@@ -18,8 +18,8 @@
 # PnG
 - [Marsard Sigius](https://github.com/An4k4pe/AnotherTime/wiki/Marsard)
 - [Ufficiale Asticus](https://github.com/An4k4pe/AnotherTime/wiki/Asticus)
-- [xxx Orlando](https://github.com/An4k4pe/AnotherTime/wiki/Re-Orlando)
-- [Myrddin Morrigan](https://github.com/An4k4pe/AnotherTime/wiki/Myrddin)
+- [Re Orlando](https://github.com/An4k4pe/AnotherTime/wiki/Re-Orlando)
+- [Console Myrddin Morrigan](https://github.com/An4k4pe/AnotherTime/wiki/Myrddin)
 # Cose interessanti
 - [Kohatu](https://github.com/An4k4pe/AnotherTime/wiki/Kohatu)
 - [Cimelio di Famiglia](https://github.com/An4k4pe/AnotherTime/wiki/Cimelio)

@@ -11,6 +11,12 @@ _omnium quod illuminat et vitam dat,_
 _a te sapientem auxilium peto_
 _effulge has manus, ut malum vincamus!_
 
+<details> Lucius
+
+![God_Lucius](https://github.com/An4k4pe/AnotherTime/assets/117487876/0a66d31c-091e-4307-8477-8b418e40ad56)
+
+</details>
+
 # Metodi di movimento
 
 # Relazione con le nazioni

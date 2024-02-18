@@ -10,3 +10,6 @@ Il gruppo approfitta del caos per fuggire e intascarsi rapidamente qualcosa dal 
 <details> <Summary> Ricompensa </summary>
 Materiali tecnologici per un valore di 2000 zenit tra cui un cristallo di Kohatu purissimo e carico e una lastra di metallo super resistente dal valore di 500 z
 </details>
+
+#Sessione 5
+Scoperta di un villaggio di ribelli con gli stemmi di fabula

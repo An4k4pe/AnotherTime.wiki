@@ -6,8 +6,8 @@ Regno sotto la superficie dell'acqua a vari chilometri di profondità, completam
 
 # Metodi di movimento
 
-Teletrasporti per il mondo esterno grazie a complicati rituali
-Hanno anche navi che percorrono rotte intorno alle nazioni maggiori, i mystriani sanno come contattarle, come la [Sea Dragon](https://github.com/An4k4pe/AnotherTime/wiki/SeaDragon)
+- Teletrasporti per il mondo esterno grazie a complicati rituali
+- Hanno anche navi che percorrono rotte intorno alle nazioni maggiori, i mystriani sanno come contattarle, come la [Sea Dragon](https://github.com/An4k4pe/AnotherTime/wiki/SeaDragon)
 
 # Relazione tra le nazioni
 

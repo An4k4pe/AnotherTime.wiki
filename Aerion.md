@@ -8,6 +8,6 @@ In un'epoca di magie oscure, **Aerion Skyherath**, monaco delle nuvole, è desti
 
 <details> <summary> Scheda personaggio </summary>
 
-![Eryon.pdf](https://github.com/An4k4pe/AnotherTime/blob/main/scheda%20eryon.pdf)
+[Eryon.pdf](https://github.com/An4k4pe/AnotherTime/blob/main/scheda%20eryon.pdf)
 
 </details>

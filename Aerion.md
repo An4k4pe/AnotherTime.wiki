@@ -6,6 +6,8 @@ Nelle [Montagne Landeer](https://github.com/An4k4pe/AnotherTime/wiki/Montagne-La
 "In un'epoca corrotta dalla magia abusata, un oscuro tiranno semina morte e distruzione. Tuttavia, un pugno destinato a colpire emergerà, portatore di giustizia e cambiamento. Con un colpo ben assestato, il male sarà sconfitto, e il destino del mondo si trasformerà, aprendo la strada a un'era di rinascita e pace".
 In un'epoca di magie oscure, **Aerion Skyherath**, monaco delle nuvole, è destinato a sconfiggere il comandante delle forze armate di Fabula con un pugno risoluto. Ma il suo destino va oltre: dovrà affrontare il re di Fabula per riportare pace. Nella profezia, Aerion si riconosce come il prescelto a cui spetta la missione di porre fine alle tenebre che hanno segnato la sua vita
 
-<details> <summary> Scheda personaggio </summary
-https://github.com/An4k4pe/AnotherTime/blob/main/scheda%20eryon.pdf
+<details> <summary> Scheda personaggio </summary>
+
+[Eryon.pdf](https://github.com/An4k4pe/AnotherTime/blob/main/scheda%20eryon.pdf)
+
 </details>

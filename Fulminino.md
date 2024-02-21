@@ -3,3 +3,9 @@
 **Giocatore**: therealPaolo
 # Fulminino Scintilla
 Proviene da [Arcanum](https://github.com/An4k4pe/AnotherTime/wiki/Arcanum), sta viaggiando per aumentare le sue conoscenze
+
+<details> <summary> Scheda personaggio </summary> 
+
+[Scheda Fulminino](https://github.com/An4k4pe/AnotherTime/blob/main/scheda%fulminino.pdf)
+
+</details>

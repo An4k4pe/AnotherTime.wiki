@@ -6,6 +6,6 @@ Proviene da [Arcanum](https://github.com/An4k4pe/AnotherTime/wiki/Arcanum), sta 
 
 <details> <summary> Scheda personaggio </summary> 
 
-[Scheda Fulminino](https://github.com/An4k4pe/AnotherTime/blob/main/scheda%fulminino.pdf)
+[Scheda Fulminino](https://github.com/An4k4pe/AnotherTime/blob/main/scheda%20fulminino.pdf)
 
 </details>

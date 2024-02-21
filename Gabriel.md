@@ -3,3 +3,9 @@
 **Giocatore**: Andrewmevans
 # Gabriel "Rusty" Raven
 Viandante proveniente da [Mystria](https://github.com/An4k4pe/AnotherTime/wiki/Mystrya) che sta esplorando il mondo come da tradizione per il suo popolo. Normalmente si muove in incognito, il suo corpo ha un gran quantitativo di magia che gli consente di muoversi in incognito. Lavora come mercenario  riconosciuto e attualmente collabora con [Laurel](https://github.com/An4k4pe/AnotherTime/wiki/Laurel) con una collaborazione fruttuosa di magia per equipaggiamento
+
+<details> <summary> Scheda Rusty </summary> 
+
+[Scheda Rusty](https://github.com/An4k4pe/AnotherTime/blob/main/scheda%rusty.pdf)
+
+</details>

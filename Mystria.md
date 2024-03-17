@@ -17,3 +17,5 @@ Loro raccolgono informazioni sulle altre nazioni vagando per il mondo in incogni
 # Modi d'uso
 Gli abitanti hanno tutti in genere uno scopo, i colori degli abiti indicano il livello nella propria attività, la foggia dell'abito indica il tipo di lavoro. viola la base, bordeaux i livelli superiori, rosso gli ufficiali.
 Le guardie hanno un aspetto simile agli alchimisti di FMA
+
+Tutti gli abitanti hanno delle specie di tatuaggi che decorano i corpi e che aumentano man mano che l'età 

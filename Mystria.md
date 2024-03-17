@@ -10,7 +10,10 @@ Regno sotto la superficie dell'acqua a vari chilometri di profondità, completam
 - Hanno anche navi che percorrono rotte intorno alle nazioni maggiori, i mystriani sanno come contattarle, come la [Sea Dragon](https://github.com/An4k4pe/AnotherTime/wiki/SeaDragon)
 
 # Relazione tra le nazioni
-
 Per quasi tutti sono o un mistero o un leggenda o un continente sconosciuto
 
 Loro raccolgono informazioni sulle altre nazioni vagando per il mondo in incognito
+
+# Modi d'uso
+Gli abitanti hanno tutti in genere uno scopo, i colori degli abiti indicano il livello nella propria attività, la foggia dell'abito indica il tipo di lavoro. viola la base, bordeaux i livelli superiori, rosso gli ufficiali.
+Le guardie hanno un aspetto simile agli alchimisti di FMA

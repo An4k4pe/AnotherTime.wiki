@@ -18,3 +18,10 @@ Raggiunta finalmente la costa vengono imbarcati su una scialuppa da quello che s
 
 
 Gilpher, l'ufficiale teburghiano che è stato 
+# Sessione 5.1 speciale FU_X_Kotra
+04/03  
+Nei panni dei soldati di [Teburg](https://github.com/An4k4pe/AnotherTime/wiki/Impero-di-Teburg) armati dei loro mech abbiamo respinto l'assalto di [Myrddin](https://github.com/An4k4pe/AnotherTime/wiki/Myrddin) rivelando tutta la superiorità militare e la preparazione antimagica dell'impero. Il console è fuggito, ma ha lasciato sul campo un braccio ed una gamba ed alcune delle sue guardie speciali a causa del bombardamento a distanza di artiglieria. 
+
+# Sessione 6 & 7 
+18-26/03
+Dopo un assestamento sulla [Seadragon](https://github.com/An4k4pe/AnotherTime/wiki/SeaDragon) si parte per un viaggio nelle profondità marine attraversando le correnti che di norma portano a [Mystria](https://github.com/An4k4pe/AnotherTime/wiki/Mystria). Dopo l'accoglienza e gli avvisi di rito, oltre alla notizia della futura dipartita del maestro di [Rusty](https://github.com/An4k4pe/AnotherTime/wiki/Gabriel), si viene accolti dal consiglio che nonostante tenti di cacciare il gruppo alla fine capitola alla necessità di aiutare il mondo a uscire da questa guerra che sta velocemente consumando tutto il [Kohatu](https://github.com/An4k4pe/AnotherTime/wiki/Kohatu). [Fulminino](https://github.com/An4k4pe/AnotherTime/wiki/Fulminino) e [Alvira](https://github.com/An4k4pe/AnotherTime/wiki/Alvira) ed [Eryon](https://github.com/An4k4pe/AnotherTime/wiki/Eryon) vengono introdotti all'arte magica di Mystra, mentre [Rusty](https://github.com/An4k4pe/AnotherTime/wiki/Gabriel) e [Laurel](https://github.com/An4k4pe/AnotherTime/wiki/Laurel) si allontanano

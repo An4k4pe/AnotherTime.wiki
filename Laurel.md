@@ -7,4 +7,5 @@ L’[ufficiale Asticus](https://github.com/An4k4pe/AnotherTime/wiki/Asticus), er
 Fuggendo ho rubato il progetto di un modulo volante che permette di superare di molto l’altezza raggiungibile da qualunque altra aeronave, il progetto però non è ancora completo. Ora che ha disertato, l’impero ha inviato i magistri per recuperare ciò che ho rubato.
 Il progetto del mecha mi ha garantito l’entrata nell’esercito, il mio maestro era in forte disaccordo con il suo sviluppo, ma credevo molto nell’ideologia di teburg e non gli ho dato ascolto, il mio più grande pentimento.
 Le altre armature e bipedi magitech nascono con dei moduli fissi non modificabili, il mio è il primo prototipo modulare
-[Laurel Velvilius (Aryon).pdf](https://github.com/An4k4pe/AnotherTime/files/14124972/Laurel.Velvilius.Aryon.pdf)
+[Laurel Velvilius (Aryon).pdf](https://github.com/An4k4pe/AnotherTime/files/14883096/Laurel.Velvilius.Aryon.pdf)
+
